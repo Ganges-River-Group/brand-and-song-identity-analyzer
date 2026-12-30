@@ -180,7 +180,7 @@ Total wall time: ~2–3 minutes. Token cost is dominated by the two Opus stages 
 
 ## License
 
-Copyright (C) 2026 Kokka & Company
+Copyright (C) 2026 Kokka Corporation
 
 This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License, or (at your option) any later version.
 
